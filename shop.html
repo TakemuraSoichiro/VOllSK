@@ -21,13 +21,25 @@
     .shop-head{padding:174px 3vw 70px;border-bottom:1px solid var(--line)}
     .shop-head .big{font-size:clamp(64px,13vw,170px);line-height:.85;letter-spacing:-.06em;font-weight:900;margin:16px 0 22px}
     .shop-head .lead{font-size:13px;line-height:1.9;color:#555;margin:0;max-width:640px}
-    .shop-note{padding:80px 3vw;border-bottom:1px solid var(--line)}
+    .product-row{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+    .product-row .p-img{background:#e9e9e5;display:block}
+    .product-row .p-img img{width:100%;height:72vh;object-fit:contain;display:block}
+    .product-row .p-info{display:flex;flex-direction:column;justify-content:center;padding:6vw}
+    .product-row .p-info h3{font-size:clamp(26px,3.4vw,44px);margin:10px 0 16px;letter-spacing:-.04em}
+    .product-row .p-info p:not(.red){font-size:13px;line-height:1.8;color:#555;margin:0}
+    .product-row .go{margin-top:34px;font-size:11px;font-weight:700;letter-spacing:.08em;display:inline-flex;gap:10px;align-items:center}
+    .product-row .go span{color:var(--red);transition:.2s}
+    .product-row:hover .go span{transform:translateX(6px)}
+    .product-row.flip .p-img{order:2}
+    .shop-note{padding:80px 3vw}
     .shop-note h3{font-size:22px;margin:0 0 14px;letter-spacing:-.02em}
     .shop-note p{font-size:13px;line-height:1.9;color:#555;margin:0;max-width:640px}
-    .shop-note .arrow{max-width:340px}
-    .spec{font-size:11px;color:var(--gray);letter-spacing:.06em;margin-top:14px}
     @media(max-width:800px){
       .shop-head{padding:130px 5vw 50px}
+      .product-row{grid-template-columns:1fr}
+      .product-row .p-img img{height:56vh}
+      .product-row .p-info{padding:34px 5vw 44px}
+      .product-row.flip .p-img{order:0}
       .shop-note{padding:60px 5vw}
     }
   </style>
@@ -61,28 +73,42 @@
     <section class="shop-head">
       <p class="eyebrow">06 — SHOP</p>
       <h1 class="big">SHOP</h1>
-      <p class="lead">プロジェクトと並行してつくられるオブジェたち。<br>現在は展示会場にて販売しています。オンライン販売は準備中です。</p>
+      <p class="lead">プロジェクトと並行してつくられるオブジェたち。<br>商品をタップすると、それぞれの商品ページへ進みます。</p>
     </section>
 
-    <section class="shop section" style="border-bottom:none">
-      <div class="shop-item">
-        <img class="shop-img" src="assets/tee-bleep-bap.jpg" alt="VOllSK TEE 001 - Bleep-Bap">
-        <div><p class="red">¥3,000</p><h3>VOllSK TEE 001</h3><p>Objects made alongside the projects.</p></div>
-      </div>
-      <div class="shop-item">
-        <img class="shop-img" src="assets/sticker-black.jpg" alt="VOllSK STICKER BLACK">
-        <div><p class="red">¥500</p><h3>VOllSK STICKER / BLACK</h3><p>Objects made alongside the projects.</p><p class="spec">φ60mm / 防水仕様</p></div>
-      </div>
-      <div class="shop-item">
-        <img class="shop-img" src="assets/sticker-white.jpg" alt="VOllSK STICKER WHITE">
-        <div><p class="red">¥500</p><h3>VOllSK STICKER / WHITE</h3><p>Objects made alongside the projects.</p><p class="spec">φ60mm / 防水仕様</p></div>
-      </div>
-    </section>
+    <a class="product-row" href="product-tee-001.html">
+      <span class="p-img"><img src="assets/tee-bleep-bap.jpg" alt="VOllSK TEE 001 - Bleep-Bap"></span>
+      <span class="p-info">
+        <p class="red">¥3,000</p>
+        <h3>VOllSK TEE 001</h3>
+        <p>Objects made alongside the projects.</p>
+        <span class="go">VIEW PRODUCT <span>→</span></span>
+      </span>
+    </a>
+
+    <a class="product-row flip" href="product-sticker-black.html">
+      <span class="p-img"><img src="assets/sticker-black.jpg" alt="VOllSK STICKER BLACK"></span>
+      <span class="p-info">
+        <p class="red">¥500</p>
+        <h3>VOllSK STICKER / BLACK</h3>
+        <p>Objects made alongside the projects.</p>
+        <span class="go">VIEW PRODUCT <span>→</span></span>
+      </span>
+    </a>
+
+    <a class="product-row" href="product-sticker-white.html">
+      <span class="p-img"><img src="assets/sticker-white.jpg" alt="VOllSK STICKER WHITE"></span>
+      <span class="p-info">
+        <p class="red">¥500</p>
+        <h3>VOllSK STICKER / WHITE</h3>
+        <p>Objects made alongside the projects.</p>
+        <span class="go">VIEW PRODUCT <span>→</span></span>
+      </span>
+    </a>
 
     <section class="shop-note">
       <h3>購入について</h3>
-      <p>オンライン販売は現在準備中です。商品は展示会場（次回：2027.02.03–02.05「BROWSING BOYS」@ DESIGN FESTA GALLERY HARAJUKU EAST 101）にて販売します。購入に関するお問い合わせはCONTACTからお願いします。</p>
-      <a class="arrow" href="index.html#contact">CONTACT <span>↗</span></a>
+      <p>オンライン販売は現在準備中です。商品は展示会場（次回：2027.02.03–02.05「BROWSING BOYS」@ DESIGN FESTA GALLERY HARAJUKU EAST 101）にて販売します。</p>
     </section>
   </main>
 
