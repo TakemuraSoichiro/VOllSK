@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOP | VOllSK（ヴォリスク）</title>
+  <meta name="description" content="VOllSK（ヴォリスク）の公式ショップ。VOllSK TEE 001、VOllSK STICKER（BLACK / WHITE）を販売。オンライン販売は準備中。">
+  <link rel="canonical" href="https://v-oll-sk.vercel.app/shop.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VOllSK">
+  <meta property="og:title" content="SHOP | VOllSK（ヴォリスク）">
+  <meta property="og:description" content="VOllSK TEE 001 / VOllSK STICKER — VOllSK公式ショップ。">
+  <meta property="og:url" content="https://v-oll-sk.vercel.app/shop.html">
+  <meta property="og:image" content="https://v-oll-sk.vercel.app/assets/tee-bleep-bap.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SHOP | VOllSK（ヴォリスク）">
+  <meta name="twitter:description" content="VOllSK TEE 001 / VOllSK STICKER — VOllSK公式ショップ。">
+  <meta name="twitter:image" content="https://v-oll-sk.vercel.app/assets/tee-bleep-bap.jpg">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .shop-head{padding:174px 3vw 70px;border-bottom:1px solid var(--line)}
+    .shop-head .big{font-size:clamp(64px,13vw,170px);line-height:.85;letter-spacing:-.06em;font-weight:900;margin:16px 0 22px}
+    .shop-head .lead{font-size:13px;line-height:1.9;color:#555;margin:0;max-width:640px}
+    .shop-note{padding:80px 3vw;border-bottom:1px solid var(--line)}
+    .shop-note h3{font-size:22px;margin:0 0 14px;letter-spacing:-.02em}
+    .shop-note p{font-size:13px;line-height:1.9;color:#555;margin:0;max-width:640px}
+    .shop-note .arrow{max-width:340px}
+    .spec{font-size:11px;color:var(--gray);letter-spacing:.06em;margin-top:14px}
+    @media(max-width:800px){
+      .shop-head{padding:130px 5vw 50px}
+      .shop-note{padding:60px 5vw}
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="logo" href="index.html"><img class="logo-mark" src="assets/logo-wide-black.png" alt=""><span>VO<span class="ll">ll</span>SK</span></a>
+    <nav>
+      <a href="index.html#projects">PROJECTS</a>
+      <a href="index.html#art">ART</a>
+      <a href="index.html#archive">ARCHIVE</a>
+      <a href="shop.html">SHOP</a>
+      <a href="index.html#about">ABOUT</a>
+      <a href="index.html#contact">CONTACT</a>
+    </nav>
+    <button class="menu" aria-label="menu"><span></span><span></span></button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#projects"><span>01</span>CURRENT PROJECT</a>
+    <a href="index.html#exhibition"><span>02</span>UPCOMING EXHIBITION</a>
+    <a href="index.html#project-list"><span>03</span>PROJECTS</a>
+    <a href="index.html#art"><span>04</span>ART</a>
+    <a href="index.html#archive"><span>05</span>ARCHIVE</a>
+    <a href="shop.html"><span>06</span>SHOP</a>
+    <a href="index.html#about"><span>07</span>ABOUT</a>
+    <a href="index.html#contact"><span>08</span>CONTACT</a>
+  </div>
+
+  <main>
+    <section class="shop-head">
+      <p class="eyebrow">06 — SHOP</p>
+      <h1 class="big">SHOP</h1>
+      <p class="lead">プロジェクトと並行してつくられるオブジェたち。<br>現在は展示会場にて販売しています。オンライン販売は準備中です。</p>
+    </section>
+
+    <section class="shop section" style="border-bottom:none">
+      <div class="shop-item">
+        <img class="shop-img" src="assets/tee-bleep-bap.jpg" alt="VOllSK TEE 001 - Bleep-Bap">
+        <div><p class="red">¥3,000</p><h3>VOllSK TEE 001</h3><p>Objects made alongside the projects.</p></div>
+      </div>
+      <div class="shop-item">
+        <img class="shop-img" src="assets/sticker-black.jpg" alt="VOllSK STICKER BLACK">
+        <div><p class="red">¥500</p><h3>VOllSK STICKER / BLACK</h3><p>Objects made alongside the projects.</p><p class="spec">φ60mm / 防水仕様</p></div>
+      </div>
+      <div class="shop-item">
+        <img class="shop-img" src="assets/sticker-white.jpg" alt="VOllSK STICKER WHITE">
+        <div><p class="red">¥500</p><h3>VOllSK STICKER / WHITE</h3><p>Objects made alongside the projects.</p><p class="spec">φ60mm / 防水仕様</p></div>
+      </div>
+    </section>
+
+    <section class="shop-note">
+      <h3>購入について</h3>
+      <p>オンライン販売は現在準備中です。商品は展示会場（次回：2027.02.03–02.05「BROWSING BOYS」@ DESIGN FESTA GALLERY HARAJUKU EAST 101）にて販売します。購入に関するお問い合わせはCONTACTからお願いします。</p>
+      <a class="arrow" href="index.html#contact">CONTACT <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <span>© VOllSK</span>
+    <span>ART / PROJECT / CULTURE</span>
+    <a href="#top">BACK TO TOP ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
