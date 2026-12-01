@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VOllSK STICKER / BLACK | SHOP | VOllSK（ヴォリスク）</title>
-  <meta name="description" content="VOllSK STICKER / BLACK ¥500 φ60mm 防水仕様 — VOllSK公式ショップ。">
-  <link rel="canonical" href="https://v-oll-sk.vercel.app/product-sticker-black.html">
+  <title>VOllSK STICKER | SHOP | VOllSK（ヴォリスク）</title>
+  <meta name="description" content="VOllSK STICKER ¥500 φ60mm 防水仕様 BLACK / WHITE — VOllSK公式ショップ。">
+  <link rel="canonical" href="https://v-oll-sk.vercel.app/product-sticker.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="VOllSK">
-  <meta property="og:title" content="VOllSK STICKER / BLACK | VOllSK">
-  <meta property="og:description" content="VOllSK STICKER / BLACK ¥500 φ60mm 防水仕様">
-  <meta property="og:url" content="https://v-oll-sk.vercel.app/product-sticker-black.html">
+  <meta property="og:title" content="VOllSK STICKER | VOllSK">
+  <meta property="og:description" content="VOllSK STICKER ¥500 φ60mm 防水仕様 BLACK / WHITE">
+  <meta property="og:url" content="https://v-oll-sk.vercel.app/product-sticker.html">
   <meta property="og:image" content="https://v-oll-sk.vercel.app/assets/sticker-black.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="VOllSK STICKER / BLACK | VOllSK">
-  <meta name="twitter:description" content="VOllSK STICKER / BLACK ¥500 φ60mm 防水仕様">
+  <meta name="twitter:title" content="VOllSK STICKER | VOllSK">
+  <meta name="twitter:description" content="VOllSK STICKER ¥500 φ60mm 防水仕様 BLACK / WHITE">
   <meta name="twitter:image" content="https://v-oll-sk.vercel.app/assets/sticker-black.jpg">
   <link rel="stylesheet" href="style.css">
   <style>
@@ -23,8 +23,6 @@
     .back-link{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.08em}
     .back-link:hover{color:var(--red)}
     .product-split{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
-    .product-split .d-img{background:#e9e9e5}
-    .product-split .d-img img{width:100%;height:100%;max-height:calc(100vh - 74px);object-fit:contain;display:block}
     .product-split .d-info{display:flex;flex-direction:column;justify-content:center;padding:6vw}
     .product-split .d-info h1{font-size:clamp(30px,4vw,54px);margin:12px 0 20px;letter-spacing:-.04em;line-height:1.05}
     .product-split .d-info .desc{font-size:13px;line-height:1.9;color:#555;margin:0}
@@ -34,8 +32,22 @@
     .spec-list dd{margin:0}
     .buy-btn{display:block;text-align:center;font-size:15px;font-weight:800;letter-spacing:.06em;border:3px solid var(--red);color:var(--red);padding:20px 28px;margin-top:38px;transition:background .2s,color .2s}
     .buy-btn:hover{background:var(--red);color:#fff}
-    .design-block{padding:80px 3vw;border-bottom:1px solid var(--line)}
-    .design-block img{width:100%;height:80vh;object-fit:contain;background:#e9e9e5;display:block}
+    .slider{background:#e9e9e5;position:relative;display:flex;flex-direction:column}
+    .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;flex:1}
+    .slides::-webkit-scrollbar{display:none}
+    .slide{flex:0 0 100%;scroll-snap-align:center}
+    .slide img{width:100%;height:100%;max-height:calc(100vh - 190px);object-fit:contain;display:block}
+    .s-nav{position:absolute;top:50%;transform:translateY(-50%);background:rgba(247,247,245,.9);border:1px solid var(--line);width:42px;height:42px;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--black)}
+    .s-prev{left:14px}.s-next{right:14px}
+    .s-nav:hover{color:var(--red);border-color:var(--red)}
+    .color-pick{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-top:1px solid var(--line);background:#f7f7f5}
+    .color-pick .c-label{font-size:10px;color:var(--gray);letter-spacing:.1em;font-weight:700}
+    .color-pick .c-name{font-size:14px;font-weight:800;letter-spacing:.06em}
+    .dots{display:flex;gap:10px}
+    .dots button{width:14px;height:14px;border-radius:50%;border:2px solid var(--black);background:transparent;cursor:pointer;padding:0}
+    .dots button[data-color="BLACK"]{background:var(--black)}
+    .dots button[data-color="WHITE"]{background:#fff}
+    .dots button.on{outline:2px solid var(--red);outline-offset:2px}
     .buy-note{padding:70px 3vw;border-bottom:1px solid var(--line)}
     .buy-note h3{font-size:22px;margin:0 0 14px;letter-spacing:-.02em}
     .buy-note p{font-size:13px;line-height:1.9;color:#555;margin:0;max-width:640px}
@@ -44,10 +56,8 @@
       .product-main{padding-top:60px}
       .back-bar{padding:18px 5vw}
       .product-split{grid-template-columns:1fr}
-      .product-split .d-img img{max-height:none;height:58vh}
+      .slide img{max-height:none;height:56vh}
       .product-split .d-info{padding:36px 5vw 48px}
-      .design-block{padding:56px 5vw}
-      .design-block img{height:60vh}
       .buy-note{padding:56px 5vw}
     }
   </style>
@@ -81,26 +91,33 @@
     <div class="back-bar"><a class="back-link" href="shop.html">← SHOP</a></div>
 
     <section class="product-split">
-      <div class="d-img"><img src="assets/sticker-black.jpg" alt="VOllSK STICKER BLACK"></div>
+      <div class="slider">
+        <div class="slides" id="slides">
+          <div class="slide"><img src="assets/sticker-black.jpg" alt="VOllSK STICKER BLACK"></div>
+          <div class="slide"><img src="assets/sticker-white.jpg" alt="VOllSK STICKER WHITE"></div>
+        </div>
+        <button class="s-nav s-prev" id="prevBtn" aria-label="前のカラー">←</button>
+        <button class="s-nav s-next" id="nextBtn" aria-label="次のカラー">→</button>
+        <div class="color-pick">
+          <div><span class="c-label">COLOR&nbsp;&nbsp;</span><span class="c-name" id="colorName">BLACK</span></div>
+          <div class="dots">
+            <button data-go="0" data-color="BLACK" class="on" aria-label="BLACK"></button>
+            <button data-go="1" data-color="WHITE" aria-label="WHITE"></button>
+          </div>
+        </div>
+      </div>
       <div class="d-info">
         <p class="red">¥500</p>
-        <h1>VOllSK STICKER / BLACK</h1>
-        <p class="desc">Objects made alongside the projects.</p>
+        <h1>VOllSK STICKER</h1>
+        <p class="desc">Objects made alongside the projects.<br>画像をスライドすると、BLACK / WHITEのカラーを選べます。</p>
         <dl class="spec-list">
+          <div><dt>COLOR</dt><dd id="specColor">BLACK / WHITE</dd></div>
           <div><dt>SIZE</dt><dd>φ60mm</dd></div>
           <div><dt>SPEC</dt><dd>防水仕様</dd></div>
           <div><dt>PRICE</dt><dd>¥500</dd></div>
         </dl>
         <a class="buy-btn" href="#buy">購入する</a>
       </div>
-    </section>
-
-    <section class="design-block">
-      <div class="section-head">
-        <span>DESIGN</span>
-        <h2>ARTWORK</h2>
-      </div>
-      <img src="assets/sticker-design-black.jpg" alt="VOllSK STICKER BLACK デザイン">
     </section>
 
     <section class="buy-note" id="buy">
@@ -116,5 +133,32 @@
     <a href="#top">BACK TO TOP ↑</a>
   </footer>
   <script src="script.js"></script>
+  <script>
+    (function(){
+      var colors=['BLACK','WHITE'];
+      var slides=document.getElementById('slides');
+      var name=document.getElementById('colorName');
+      var spec=document.getElementById('specColor');
+      var dots=document.querySelectorAll('.dots button');
+      var idx=0;
+      function set(i){
+        idx=Math.max(0,Math.min(colors.length-1,i));
+        name.textContent=colors[idx];
+        spec.textContent=colors[idx];
+        dots.forEach(function(d,j){d.classList.toggle('on',j===idx)});
+      }
+      function go(i){
+        set(i);
+        slides.scrollTo({left:slides.clientWidth*idx,behavior:'smooth'});
+      }
+      slides.addEventListener('scroll',function(){
+        var i=Math.round(slides.scrollLeft/slides.clientWidth);
+        if(i!==idx) set(i);
+      },{passive:true});
+      document.getElementById('prevBtn').addEventListener('click',function(){go(idx-1)});
+      document.getElementById('nextBtn').addEventListener('click',function(){go(idx+1)});
+      dots.forEach(function(d){d.addEventListener('click',function(){go(parseInt(d.dataset.go,10))})});
+    })();
+  </script>
 </body>
 </html>

@@ -21,12 +21,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://v-oll-sk.vercel.app/product-sticker-black.html</loc>
+    <loc>https://v-oll-sk.vercel.app/product-sticker.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://v-oll-sk.vercel.app/product-sticker-white.html</loc>
+    <loc>https://v-oll-sk.vercel.app/product-logo-sticker.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
