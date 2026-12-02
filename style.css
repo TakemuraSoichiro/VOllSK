@@ -71,6 +71,10 @@ nav a:hover:after,.social a:hover:after{width:100%}
 .contact-body{padding:35px 0 20px}.contact-body>p{font-size:11px;font-weight:700}
 .contact-link{display:inline-block;font-size:clamp(30px,6vw,90px);font-weight:800;letter-spacing:-.06em;border:3px solid var(--red);padding:18px 28px;margin:25px 0 70px;max-width:100%;box-sizing:border-box;white-space:nowrap;transition:background .2s,color .2s}
 .contact-link:hover{background:var(--red);color:#fff}
+.contact-form-btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:340px;box-sizing:border-box;border:3px solid var(--red);padding:18px 28px;font-size:14px;font-weight:800;letter-spacing:.08em;color:var(--black);transition:background .2s,color .2s}
+.contact-form-btn span{color:var(--red);transition:color .2s}
+.contact-form-btn:hover{background:var(--red);color:#fff}
+.contact-form-btn:hover span{color:#fff}
 .social{display:flex;gap:30px;font-size:11px;font-weight:700}
 footer{padding:25px 3vw;display:flex;justify-content:space-between;font-size:9px;color:#666}
 footer a{color:var(--black)}
