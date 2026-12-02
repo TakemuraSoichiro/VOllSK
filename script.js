@@ -1,3 +1,16 @@
+document.documentElement.classList.add('js');
+const revealTargets = document.querySelectorAll('.section-head, .feature, .project-card, .art-piece, .archive-list a, .shop-teaser, .product-row, .product-split, .design-block, .buy-note, .shop-head, .shop-note, .face-title, .face-statement, .face-gallery figure, .face-info, .about-copy, .contact-body');
+revealTargets.forEach(el => el.classList.add('reveal'));
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+  revealTargets.forEach(el => io.observe(el));
+} else {
+  revealTargets.forEach(el => el.classList.add('in'));
+}
 const cards = document.querySelectorAll('.placeholder');
 cards.forEach((card, i) => {
   card.addEventListener('mousemove', e => {
