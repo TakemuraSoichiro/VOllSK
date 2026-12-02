@@ -1,5 +1,5 @@
 document.documentElement.classList.add('js');
-const revealTargets = document.querySelectorAll('.section-head, .feature, .project-card, .art-piece, .archive-list a, .shop-teaser, .product-row, .product-split, .design-block, .buy-note, .shop-head, .shop-note, .face-title, .face-statement, .face-gallery figure, .face-info, .about-copy, .contact-body');
+const revealTargets = document.querySelectorAll('.section-head, .feature, .project-card, .art-piece, .archive-list a, .shop-teaser, .product-row, .product-split, .design-block, .buy-note, .shop-head, .shop-note, .face-title, .face-statement, .face-gallery figure, .face-info, .about-copy, .contact-body, .contact-head, .c-form, .contact-alt');
 revealTargets.forEach(el => el.classList.add('reveal'));
 if ('IntersectionObserver' in window) {
   const io = new IntersectionObserver(entries => {
